@@ -1,6 +1,11 @@
 [
   {
     "category": "AI",
+    "title": "Why biologists sense an AI reckoning ahead",
+    "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
+  },
+  {
+    "category": "AI",
     "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
     "link": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/"
   },
@@ -10,23 +15,18 @@
     "link": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/"
   },
   {
-    "category": "AI",
-    "title": "The Download: Changing Hollywood’s longevity narrative",
-    "link": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/"
+    "category": "WORLD",
+    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+    "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
   },
   {
     "category": "WORLD",
-    "title": "China threatens measures against US laws to restrict AI chip exports",
-    "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
+    "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+    "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss"
   },
   {
     "category": "WORLD",
-    "title": "Four Seasons singer Frankie Valli dies aged 92 ",
-    "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "category": "WORLD",
-    "title": "European investigators to help Serbia establish cause of deadly explosion",
-    "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss"
+    "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+    "link": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss"
   }
 ]
