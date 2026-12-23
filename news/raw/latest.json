@@ -1,18 +1,18 @@
 [
   {
     "category": "AI",
+    "title": "The Download: Science’s existential AI crisis and the right to know",
+    "link": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/"
+  },
+  {
+    "category": "AI",
+    "title": "This astrophysicist’s techniques could reveal the very first stars",
+    "link": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/"
+  },
+  {
+    "category": "AI",
     "title": "The Download: The year’s worst tech and biology’s AI reckoning",
     "link": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/"
-  },
-  {
-    "category": "AI",
-    "title": "AI in science: 5 existential questions, answered",
-    "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
-  },
-  {
-    "category": "AI",
-    "title": "MIT Technology Review’s most popular stories of 2026",
-    "link": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/"
   },
   {
     "category": "WORLD",
@@ -21,12 +21,12 @@
   },
   {
     "category": "WORLD",
-    "title": "SpaceX makes historic double catch of Starship rocket",
-    "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss"
+    "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+    "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
   },
   {
     "category": "WORLD",
-    "title": "What we know about Ukraine's new ballistic missile",
-    "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss"
+    "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire ",
+    "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
   }
 ]
