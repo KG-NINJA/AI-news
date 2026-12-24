@@ -1,6 +1,11 @@
 [
   {
     "category": "AI",
+    "title": "AI is giving people an extreme case of future shock",
+    "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+  },
+  {
+    "category": "AI",
     "title": "The problem with crop-based jet fuel",
     "link": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/"
   },
@@ -10,14 +15,9 @@
     "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/"
   },
   {
-    "category": "AI",
-    "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-    "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
-  },
-  {
     "category": "WORLD",
-    "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches ",
-    "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+    "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+    "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
   },
   {
     "category": "WORLD",
@@ -26,7 +26,7 @@
   },
   {
     "category": "WORLD",
-    "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+    "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
     "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
   }
 ]
