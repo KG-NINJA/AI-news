@@ -1,18 +1,23 @@
 [
   {
     "category": "AI",
+    "title": "How will we know when we’ve found life beyond Earth?",
+    "link": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/"
+  },
+  {
+    "category": "AI",
+    "title": "Four predictions for cybersecurity in 2027",
+    "link": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/"
+  },
+  {
+    "category": "AI",
     "title": "This invisible light could make indoor air safer",
     "link": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/"
   },
   {
-    "category": "AI",
-    "title": "What’s next in space for 2027",
-    "link": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/"
-  },
-  {
-    "category": "AI",
-    "title": "Tiny trackers are unlocking the lives of insects",
-    "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/"
+    "category": "WORLD",
+    "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+    "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
   },
   {
     "category": "WORLD",
@@ -21,12 +26,7 @@
   },
   {
     "category": "WORLD",
-    "title": "Trump says he will not sign bill that puts tight limits on AI chip exports ",
-    "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "category": "WORLD",
-    "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-    "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+    "title": "Putin admits Russian cruise missile entered Finnish airspace",
+    "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss"
   }
 ]
