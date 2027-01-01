@@ -1,6 +1,11 @@
 [
   {
     "category": "AI",
+    "title": "Until breathing feels good",
+    "link": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/"
+  },
+  {
+    "category": "AI",
     "title": "How Copenhagen charts a path forward for clean shipping",
     "link": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/"
   },
@@ -10,23 +15,18 @@
     "link": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/"
   },
   {
-    "category": "AI",
-    "title": "Here are the climate highs and lows of 2026",
-    "link": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/"
+    "category": "WORLD",
+    "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+    "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss"
   },
   {
     "category": "WORLD",
-    "title": "At least 60 dead after avalanche buries Kashmir village",
-    "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+    "title": "Inside Havana shipyard targeted by US strikes",
+    "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss"
   },
   {
     "category": "WORLD",
-    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-    "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "category": "WORLD",
-    "title": "'The toughest year for Cubans' - BBC reports from Havana",
-    "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss"
+    "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+    "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
   }
 ]
